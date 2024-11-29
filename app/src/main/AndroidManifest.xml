@@ -1,0 +1,55 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.hfad.comestic">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Comestic"
+        tools:targetApi="31">
+
+        <!-- Splash Activity -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Comestic" />
+
+        <!-- 功效活動 -->
+        <activity android:name=".PoreImprovementActivity" android:label="改善毛孔" />
+        <activity android:name=".WhiteningActivity" android:label="美白" />
+        <activity android:name=".ExfoliationActivity" android:label="去角質" />
+        <activity android:name=".BlackheadControlActivity" android:label="黑頭粉刺" />
+        <activity android:name=".SunscreenActivity" android:label="防曬" />
+        <activity android:name=".AcneTreatmentActivity" android:label="去痘" />
+
+        <!-- 膚質活動 -->
+        <activity android:name=".TonerActivity" android:label="化妝水" />
+        <activity android:name=".FaceMaskActivity" android:label="面膜" />
+        <activity android:name=".SerumActivity" android:label="精華液" />
+        <activity android:name=".FacialCleanserActivity" android:label="洗面乳" />
+        <activity android:name=".LotionActivity" android:label="乳液" />
+        <activity android:name=".MakeupRemoverActivity" android:label="卸妝水" />
+
+
+    </application>
+</manifest>
+
+
+

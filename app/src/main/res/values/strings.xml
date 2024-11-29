@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">美麗配方</string>
+    <string name="category_image">分類圖片</string>
+    <string name="lipstick">口紅</string>
+    <string name="perfume">香水</string>
+    <string name="skincare">護膚品</string>
+    <string name="skin_type_image">膚質圖片</string>
+</resources>

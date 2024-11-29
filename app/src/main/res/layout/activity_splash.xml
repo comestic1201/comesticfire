@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <!-- 圓弧文字 -->
+    <com.hfad.comestic.ArcTextView
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="16dp"
+        android:layout_gravity="center" />
+
+    <!-- 門形圖片容器 -->
+    <FrameLayout
+        android:layout_width="320dp"
+        android:layout_height="350dp"
+        android:background="@drawable/door_shape"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/splashlogo"
+            android:contentDescription="@string/app_name" />
+    </FrameLayout>
+
+
+
+    <!-- 進入按鈕 -->
+    <Button
+        android:id="@+id/signInButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:padding="12dp"
+        android:background="@android:color/black"
+        android:text="進入"
+        android:textColor="@android:color/white"
+        android:textStyle="bold" />
+</LinearLayout>
+
+
+
